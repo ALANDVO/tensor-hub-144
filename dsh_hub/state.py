@@ -89,7 +89,8 @@ def archive_session(session_id: str, state: Optional[Dict[str, Any]] = None) -> 
     for rec in sessions:
         if rec["id"] == session_id:
             rec["state"] = "archived"
-            state.setdefault("archived_session_ids", []).append(session_id)
+            if session_id not in state.setdefault("archived_session_ids", []):
+                state.setdefault("archived_session_ids", []).append(session_id)
             save_state(state)
             return True
     return False

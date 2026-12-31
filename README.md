@@ -1,6 +1,6 @@
-# dsh-go — DeepSeek Harness Companion
+# dsh-go — DeepSeek Harness Companion — Alan Vo
 
-Current version: `1.0.0`.
+Current version: `1.1.0`.
 
 > Work in progress. This checkpoint may be incomplete or fail tests. See PLAN.md and STATUS.md before use.
 
